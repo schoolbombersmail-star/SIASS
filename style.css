@@ -1,0 +1,443 @@
+body {
+  background: linear-gradient(135deg, #5c0100, #4a6e2e);
+  
+  height: 100vh;
+  margin: 0;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  
+  font-family: Arial, sans-serif;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  font-family: Georgia, serif;
+  color: #624317;
+  background-color: #dfc76d;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.index-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 900px;
+  margin: 20px auto;
+  box-sizing: border-box;
+}
+
+.index-container img {
+  width: 50%;
+  object-fit: contain;
+  position: relative;
+  right: 90px;
+}
+
+.index-container .text {
+  width: 50%;
+  font-size: 2.0rem;
+  font-weight: bold;
+  font-family: Georgia, serif;
+  color: #dfc76d;
+  line-height: 0.5;
+  white-space: nowrap;
+  position: relative;
+  right: 80px;
+  top: 100px;
+}
+
+#indexbutton {
+  position: relative;
+  left: 200px;
+  bottom: 100px;
+}
+
+.logintop {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 900px;
+  box-sizing: border-box;
+  position: relative;
+  bottom: 60px;
+}
+
+.logintop img {
+  width: 100px;
+  height: auto;
+  object-fit: contain;
+}
+
+.center-text {
+  text-align: center;
+  flex: 1;
+  color: #dfc76d;
+  font-family: Georgia, serif;
+  white-space: nowrap;
+  margin: 40px;
+}
+
+.center-text h1 {
+  margin: 0;
+  font-size: 3rem;
+}
+
+.center-text h5 {
+  margin: 5px 0 0;
+  font-size: 1.5rem;
+}
+
+label
+{
+  color: #dfc76d;
+  font-family: Georgia, serif;
+  margin: 20px;
+  font-size: 1.4rem;
+  position: relative;
+  bottom: 30px;
+}
+
+input[type="text"]
+{
+  background-color:  #dfc76d;
+  border: 1px solid #dfc76d; 
+  border-radius: 4px;
+  font-family: Georgia, serif;
+  color: #624317;
+  font-size: 20px;
+  letter-spacing: 4px;
+  width: 650px;
+  padding: 10px;
+  margin: 10px;
+  position: relative;
+  bottom: 30px;
+}
+
+input[type="password"]
+{
+  background-color:  #dfc76d;
+  border: 1px solid #dfc76d; 
+  border-radius: 4px;
+  font-family: Georgia, serif;
+  color: #624317;
+  font-size: 20px;
+  letter-spacing: 4px;
+  width: 650px;
+  padding: 10px;
+  margin: 10px;
+  position: relative;
+  bottom: 30px;
+  
+}
+
+#loginbutton
+{
+ position: relative;
+  left: 280px;
+  bottom: 0px;
+}
+
+.img-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 140px;
+  margin-top: 50px;
+}
+
+.imgtxt {
+  text-align: center;
+  font-family: Georgia, serif;
+  color: #dfc76d;
+  font-size: 30px;
+}
+
+.imgtxt p {
+  position: relative;
+  bottom: 25px;
+}
+
+.imgtxt img {
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.imgtxt img:hover {
+  transform: scale(1.1);
+}
+
+#logout {
+  width: 10px;
+  height: auto;
+  object-fit: contain;
+  position: relative;
+  bottom: 50px;
+  left: 450px;
+}
+
+#logout img {
+  width: 50px;
+  height: auto;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+#logout img:hover {
+  transform: scale(1.1);
+}
+  
+.areusure {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 140px;
+  position: relative;
+  bottom: 40px;
+}
+
+.areusure img {
+  width: 50px;
+  height: auto;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.areusure img:hover {
+  transform: scale(1.1);
+}
+
+.areusure h1 {
+  font-family: Georgia, serif;
+  color: #624317;
+  font-size: 25px;
+  padding: 30px;
+  margin: 30px;
+  text-align: center;
+  width: 650px;
+  background-color:  #dfc76d;
+  border-radius: 10px;
+}
+
+.usualback {
+  width: 10px;
+  height: auto;
+  object-fit: contain;
+}
+
+#gradesback {
+  position: relative;
+  bottom: 120px;
+  right: 510px;
+}
+
+.usualback img {
+  width: 50px;
+  height: auto;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.usualback img:hover {
+  transform: scale(1.1);
+}
+
+.ifbuttons {
+  width: 800px;
+  margin: 20px;
+  position: relative;
+  bottom: 30px;
+}
+
+#gradesback2 {
+  position: relative;
+  top: 22px;
+  right: 510px;
+}
+
+.home {
+  width: 10px;
+  height: auto;
+  object-fit: contain;
+}
+
+#gradeshome {
+  position: relative;
+  bottom: 23px;
+  left: 460px;
+}
+
+.home img {
+  width: 50px;
+  height: auto;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.home img:hover {
+  transform: scale(1.1);
+}
+
+#grades-sem1 {
+  background-color: #dfc76d;
+  border-style: solid;
+  border-color: #624317;
+  border-collapse: collapse;
+  position: relative;
+  bottom: 40px;
+}
+  
+#grades-sem2 {
+  background-color: #dfc76d;
+  border-style: solid;
+  border-color: #624317;
+  border-collapse: collapse;
+  position: relative;
+  bottom: 40px;
+  
+}
+
+th, td {
+  font-family: Georgia, serif;
+  color: #624317;
+  font-size: 18px;
+  padding: 5px;
+}
+
+caption {
+  font-family: Georgia, serif;
+  color: #dfc76d;
+  font-size: 20px;
+  margin: 5px;
+}
+
+.profile-container {
+  margin: 20px auto;
+  box-sizing: border-box;
+  background-color: #dfc76d;
+  border: 3px solid #624317;
+  border-radius: 40px;
+  padding: 20px;
+  width: 600px;
+  max-width: 900px;
+  box-sizing: border-box;
+}
+
+#profile-pic {
+  width: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 3px solid #624317;
+}
+
+.profile-container2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  position: relative;
+  bottom: 40px;
+}
+
+.value{
+  font-family: Georgia, serif;
+  color: #624317;
+  font-size: 20px;
+  margin: 10px;
+}
+
+.label {
+  font-family: Georgia, serif;
+  color: #624317;
+  font-size: 20px;
+  margin: 10px;
+}
+
+#profileh {
+  font-family: Georgia, serif;
+  color: #dfc76d;
+  font-size: 40px;
+  position: relative;
+  bottom: 40px;
+  right: 200px;
+}
+
+#schedule-1st {
+  background-color: #dfc76d;
+  border-style: solid;
+  border-color: #624317;
+  border-collapse: collapse;
+  position: relative;
+  bottom: 70px;
+  width: 900px;
+}
+
+#schedule-1st th, td {
+  font-size: 15px;
+  padding: 5px;
+}
+
+.info-section {
+  font-family: Georgia, serif;
+  color: #dfc76d;
+  font-size: 20px;
+  margin: 30px;
+}
+
+.info-section h1 {
+  color: #dfc76d;
+  font-size: 45px;
+  position: relative;
+  text-align: center;
+  top: 10px;
+}
+
+.info-section h3 {
+  color: #dfc76d;
+  font-size: 30px;
+  text-align: center;
+  position: relative;
+  bottom: 20px;
+}
+
+#schedulehome {
+  position: relative;
+  top: 77px;
+  left: 460px;
+}
+
+#scheduleback {
+  position: relative;
+  top: 122px;
+  right: 510px;
+}
+
+#schedule-2nd {
+  background-color: #dfc76d;
+  border-style: solid;
+  border-color: #624317;
+  border-collapse: collapse;
+  position: relative;
+  bottom: 70px;
+  width: 900px;
+}
+
+#schedule-2nd th, td {
+  font-size: 15px;
+  padding: 5px;
+}
+
